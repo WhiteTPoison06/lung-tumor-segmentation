@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Large model weights & checkpoints
+*.pth
+*.ckpt
+lightning_logs/
+
+# Large NIfTI / medical imaging files
+*.nii
+*.nii.gz
+*.dcm
+
+# Large data files
+imagesTr/
+imagesTs/
+labelsTr/
+nifti_data/
+nsclc_radiomics/
+nsclc_radiomics_nifti/
+external_ct_demo/
+notebook_outputs/
+occlusion_results/
+v8_outputs/
+output/
+metadata/
+
+# Large CSV datasets
+Drug_sensitivity_AUC_*.csv
+
+# Large GIFs and images (keep small ones)
+segmentation.gif
+output.gif
+*.backup
+
+# Logs
+*.log
+*.err
+logs/
+
+# Mac metadata files
+._*
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Large preprocessed data
+Aryan/working/
+*.npy
+
+# Misc
+dump.txt
+_check.txt

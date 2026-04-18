@@ -1,0 +1,17 @@
+train/0
+44.npy to 62.npy
+
+train/31
+37.npy to 61.npy
+
+train/32
+47.npy to 74.npy
+
+train/48
+175.npy to 234.npy
+
+val/57
+49.npy to 57.npy
+
+val/60
+16.npy to 22.npy
